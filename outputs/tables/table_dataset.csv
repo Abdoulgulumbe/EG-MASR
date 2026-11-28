@@ -1,0 +1,4 @@
+Split,Claims,SUPPORT,CONTRADICT,NOT_ENOUGH_INFO,Supported (binary),Unsupported (binary)
+Training (fit),647,266,131,250,266,381
+Validation,162,66,42,54,66,96
+Test (evaluation),300,124,64,112,124,176
